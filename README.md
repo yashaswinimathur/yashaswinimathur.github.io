@@ -11,7 +11,7 @@ One self-contained page, `index.html`, in the "ink" style: black and white, with
 
 ## Updating
 - **News:** add an `<li>` at the top; keep about 6–8 items.
-- **Papers:** each paper is a `<div class="paper">`. Uncomment its pills (JCSS, Slides, Talk video, Background notes) as they come. Slides and notes live in your `talks` repo, at `USERNAME.github.io/talks/...`.
+- **Papers:** each paper is a `<div class="paper">`. Uncomment its pills (JCSS, Slides, Talk video, Background notes) as they come. Slides and notes live in your `shelf` repo, at `USERNAME.github.io/shelf/...`.
 - **Talks and notes:** a commented-out section is ready for when the first one is online.
 - **Manuscripts:** check with co-authors before this section goes public.
 - Update "Last updated" in the footer.
